@@ -53,6 +53,11 @@ No technical setup is needed — it works like a plugin for Claude Desktop.
    }
 	3.	Restart Claude Desktop — now you can ask it to read, organise, and manage your chosen folder.
 
+## Support
+- If you need any help setting up or using Document-Vault, just email us at **hello@biznezstack.com** and our team will be happy to assist you.  
+- Your calendar data never leaves your machine — it’s private and secure.  
+
+
 ## Example Use Cases
 	•	Estate Agent: “List all files in my New Listings folder and show me the largest photos.”
 	•	Landlord: “Find the tenancy agreement for 22 High Street and tell me the expiry date.”
